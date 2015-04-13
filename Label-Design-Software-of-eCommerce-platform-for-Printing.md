@@ -1,0 +1,1 @@
+Design any kind or any size of label with use of [PrintCommerce label design software](http://www.print-commerce.com/label-design-software.html). You can just configure this software with your eCommerce platform and allow label design to your premium clientele.
